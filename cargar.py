@@ -19,7 +19,7 @@ def cargar_config(config, backlog, solo=None):
     MARCA, PREFIJO, SOLO = CFG["etiqueta"], CFG["marcador"], solo
     ruta = Path(backlog).resolve()
     ITEMS[:] = json.loads(ruta.read_text(encoding="utf-8"))
-    STATE = ruta.with_name("estado.json")
+    STATE = ruta.with_name(f"{OWNER}-{REPO}-{PNUM}.estado.json")   # uno por destino
     S.clear()
     if STATE.exists(): S.update(json.loads(STATE.read_text(encoding="utf-8")))
 

@@ -54,9 +54,16 @@ class Carga(unittest.TestCase):
         self.assertEqual((len(falso.issues), falso.estados_puestos), (3, 3))
         correr()
         self.assertEqual((len(falso.issues), falso.estados_puestos), (3, 3))
-        (d / "estado.json").unlink()      # clon nuevo, sin archivo de estado
+        (d / "tu-usuario-u-organizacion-tu-repositorio-1.estado.json").unlink()      # clon nuevo, sin archivo de estado
         correr()
         self.assertEqual((len(falso.issues), falso.estados_puestos), (3, 3))
+        config = json.loads((d / "config.json").read_text(encoding="utf-8"))
+        config["repo"] = "otro-repositorio"      # otro destino: no hereda el avance del anterior
+        (d / "config.json").write_text(json.dumps(config), encoding="utf-8")
+        falso = Falso()
+        cargar.gql = falso.gql
+        correr()
+        self.assertEqual(len(falso.issues), 3)
 
 
 if __name__ == "__main__":

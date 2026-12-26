@@ -66,9 +66,9 @@ sin duplicar. Quitar un elemento del JSON **no** borra ni cierra su issue.
 | `El project no tiene el estado ...` | Corrige `estado_inicial` o crea esa opción. |
 | `Faltan opciones de Sprint` | Añádelas al campo `Sprint` del Project. |
 | Error de permisos o scopes | `gh auth refresh -s project` |
-| Perdiste `estado.json` | Usa la misma `etiqueta` y `marcador` y ejecuta `run`: reconoce lo ya creado. |
+| Perdiste el archivo `*.estado.json` | Usa la misma `etiqueta` y `marcador` y ejecuta `run`: reconoce lo ya creado. |
 
 ## 8. Guarda tus datos
 
-`config.json`, `backlog.json` y `estado.json` no se versionan aquí. Cópialos a un lugar privado
+`config.json`, `backlog.json` y `*.estado.json` no se versionan aquí. Cópialos a un lugar privado
 si quieres conservarlos, sobre todo `backlog.json`, `etiqueta` y `marcador`.

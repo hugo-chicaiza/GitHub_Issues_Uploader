@@ -58,5 +58,5 @@ Otras rutas: `--config otra.json --backlog otro.json`.
 - `backlog.json` manda: al volver a ejecutar se sobrescriben el título y el cuerpo editados en GitHub
   de los issues que hayan cambiado en el JSON (o de todos, si se perdió el archivo de estado).
 - No cambies `etiqueta` ni `marcador` después de la primera carga: se crearían duplicados.
-- El avance se guarda en `estado.json`, junto al backlog. No se versiona.
+- El avance se guarda en `<owner>-<repo>-<project>.estado.json`, junto al backlog (uno por destino). No se versiona.
 - GitHub admite unas 500 creaciones por hora, por eso una carga grande tarda.
