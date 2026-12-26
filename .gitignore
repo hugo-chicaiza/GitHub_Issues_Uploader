@@ -1,0 +1,7 @@
+config.json
+backlog.json
+estado.json
+*.estado.json
+*.tmp
+*.log
+__pycache__/

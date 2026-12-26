@@ -1,0 +1,9 @@
+{
+  "owner": "tu-usuario-u-organizacion",
+  "repo": "tu-repositorio",
+  "project": 1,
+  "etiqueta": "backlog",
+  "marcador": "issue-uploader",
+  "estado_inicial": "Backlog",
+  "sprints": ["S1", "S2"]
+}

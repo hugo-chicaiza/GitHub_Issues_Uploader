@@ -1,0 +1,35 @@
+[
+  {
+    "key": "MOD-ACC",
+    "nivel": "modulo",
+    "padre": null,
+    "modulo": "ACC",
+    "title": "[ACC] Módulo: Acceso",
+    "body": "### Alcance\nInicio de sesión y permisos.",
+    "inicio": "2030-01-07",
+    "fin": "2030-02-01",
+    "sprint": ""
+  },
+  {
+    "key": "ACC-I01",
+    "nivel": "issue",
+    "padre": "MOD-ACC",
+    "modulo": "ACC",
+    "title": "[ACC] Iniciar sesión",
+    "body": "### Criterios de aceptación\n- El usuario entra con su correo.",
+    "inicio": "2030-01-07",
+    "fin": "2030-01-18",
+    "sprint": "S1"
+  },
+  {
+    "key": "ACC-I01-S1",
+    "nivel": "subissue",
+    "padre": "ACC-I01",
+    "modulo": "ACC",
+    "title": "[ACC] Pantalla de inicio de sesión",
+    "body": "Formulario y mensajes de error.",
+    "inicio": "2030-01-07",
+    "fin": "2030-01-11",
+    "sprint": "S1"
+  }
+]
